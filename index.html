@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Resizing and Preparing Images Without an App</title><meta name="description" content="Practical notes on resizing photos for uploads, converting between formats, and keeping file sizes sane."><meta name="robots" content="index,follow"><style>body{font-family:Georgia,serif;max-width:720px;margin:48px auto;padding:0 22px;line-height:1.72;color:#222}h1{font-size:1.55rem;line-height:1.32;margin-bottom:.6rem}h2{font-size:1.02rem;margin-top:2rem;color:#333}.lede{color:#444}.foot{margin-top:2.6rem;color:#666;font-size:.9rem;border-top:1px solid #ddd;padding-top:1rem}a{color:#14508a}</style></head><body><h1>Resizing and Preparing Images Without an App</h1>
+<p class="lede">Image prep looks trivial until you have forty photos and a size limit. Here is the routine I settled on
+after too many "upload failed" errors.</p>
+
+<h2>Start with the destination constraint</h2>
+<p>Before touching a single pixel, find out what the destination actually accepts. Every form has different
+limits: maximum file size, maximum dimensions, sometimes a required aspect ratio. A photo that looks fine
+on your screen can be three times over the limit. Sorting the files by size first and dealing with the
+largest ones saves redoing work later.</p>
+
+<h2>Resize before you compress</h2>
+<p>A 6000-pixel-wide photo at 4&nbsp;MB becomes a 400&nbsp;KB file when resized to 1500 pixels, with no
+compression needed at all. People reach for a compressor first and end up with a soft, blocky image
+that was never necessary. Resize first, compress second, and only if still needed.</p>
+<p>For batches, a <a href="https://www.bulkpicresizer.com">bulk resizer</a> that handles a whole folder in
+one pass is the difference between five minutes and an afternoon. The thing to check: whether it
+preserves the aspect ratio. If it stretches a portrait photo into a square, discard that tool.</p>
+
+<h2>Format choice</h2>
+<p>Photographs belong in JPEG or WebP. Screenshots, diagrams and anything with text belong in PNG, because
+JPEG artifacts around hard edges are ugly and obvious. Animated images are usually better as GIF or the
+modern animated WebP. Getting this wrong is the most common reason a perfectly sized image looks bad.</p>
+
+<h2>When you need something generated rather than edited</h2>
+<p>Sometimes the asset does not exist yet. A quick illustration, a placeholder, a decorative image for a
+post. Generating one is faster than hunting a stock library, provided you check the output for the
+usual failures: hands, lettering, symmetry, and anything that should be round but is not. I use an
+<a href="https://www.picshik.com">image generator</a> for first drafts and always treat the result as a
+draft, not a final asset.</p>
+
+<h2>The check nobody does</h2>
+<p>Open the finished file at 100% zoom, not fitted to the window. Fitted views hide softness and
+artifacts. If it looks sharp at full size on a normal screen, it will survive being posted anywhere.</p>
+
+<p class="foot">Notes to myself. No tracking, no affiliate links.</p>
+</body></html>
